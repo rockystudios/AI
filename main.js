@@ -9,7 +9,8 @@ submitButton.addEventListener("click", () => {
   const typedText = inputField.value;
 
   // Send output to the webpage
-  outputDiv.textContent = "You typed: " + typedText;
+  if (typedText === "Hello".lower)
+      outputDiv.textContent = "Hello, How can I help you today!"
 
   // Optional: Clear the input box afterward
   inputField.value = "";
